@@ -9,7 +9,7 @@ export default function Header() {
     const [srcMenu, setSrcMenu] = useState('/icons/open.svg'); // estado
 
     return (
-        <div>
+        <header>
             <button type='button' onClick={() => setSrcMenu(srcMenu === '/icons/open.svg' ? '/icons/close.svg' : '/icons/open.svg')} className={styles.btn}> {/*botão com evento*/}
                 <Image src={srcMenu} width={30} height={30} alt='menu' />
             </button>
@@ -27,6 +27,6 @@ export default function Header() {
                 </header>
             }
 
-        </div >
+        </header >
     )
 }

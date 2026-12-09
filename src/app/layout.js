@@ -15,6 +15,9 @@ export default function RootLayout({ children }) {
       <body>
         <Header />
         {children}
+        <footer>
+          <Footer />
+        </footer>
       </body>
     </html>
   );

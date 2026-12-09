@@ -2,8 +2,28 @@ import styles from './Footer.module.css';
 
 export default function Footer() {
     return (
-        <footer>
+        <div>
             <p>Footer</p>
-        </footer>
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
     )
 }
